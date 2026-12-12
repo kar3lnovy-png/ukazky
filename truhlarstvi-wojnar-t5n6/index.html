@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Truhlářství Wojnar – kuchyně a nábytek na míru | Český Těšín</title>
+<meta name="description" content="Výroba kuchyní a nábytku na míru. Truhlářství Wojnar, Český Těšín – Dolní Žukov. Zaměření a rozpočet zakázky zdarma.">
+<style>
+  :root{
+    --ink:#2b2118; --muted:#6b5a4a; --paper:#fbf7f0; --card:#ffffff;
+    --wood:#9a6a3f; --wood-dark:#6f4a28; --wood-light:#e8d5bd; --line:#e5d8c6;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em;font-weight:600}
+  p{margin:0 0 1em}
+  a{color:var(--wood-dark)}
+  .banner{background:#2b2118;color:#f5ead9;text-align:center;padding:.65rem 1rem;font-size:.92rem}
+  .banner a{color:#f0c98f}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+  header.site{padding:1.1rem 0;border-bottom:1px solid var(--line)}
+  .site-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+  .brand{font-family:Georgia,serif;font-size:1.35rem;font-weight:700;letter-spacing:.02em}
+  .brand span{display:block;font-family:system-ui,sans-serif;font-size:.85rem;font-weight:400;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+  nav a{margin-left:1.25rem;text-decoration:none;font-weight:600;font-size:.95rem}
+  nav a:first-child{margin-left:0}
+  .hero{padding:4.5rem 0 3.5rem;background:
+    radial-gradient(700px 320px at 85% 0%, rgba(196,144,90,.35), transparent 65%),
+    linear-gradient(160deg,#f7ecdb 0%,#fbf7f0 55%,#f3e4cc 100%)}
+  .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:700;color:var(--wood);margin-bottom:1rem}
+  .hero h1{font-size:clamp(2.2rem,5.5vw,3.6rem);max-width:14ch}
+  .hero .lead{font-size:1.15rem;color:#4a3a2c;max-width:56ch}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+  .btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--wood-dark)}
+  .btn-primary{background:var(--wood-dark);color:#fff}
+  .btn-primary:hover{background:var(--wood)}
+  .btn-ghost{color:var(--wood-dark);background:transparent}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin-top:2.8rem}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
+  .fact strong{font-family:Georgia,serif;font-size:1.5rem;display:block;color:var(--wood-dark)}
+  .fact span{color:var(--muted);font-size:.95rem}
+  section{padding:3.5rem 0}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(1.7rem,3.5vw,2.3rem)}
+  .section-lead{color:var(--muted);max-width:62ch}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;margin-top:2rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+  .card .swatch{height:10px;border-radius:999px;margin-bottom:1.1rem;background:linear-gradient(90deg,#c4905a,#9a6a3f,#6f4a28)}
+  .card:nth-child(2) .swatch{background:linear-gradient(90deg,#e0bd8d,#c4905a,#9a6a3f)}
+  .card h3{font-size:1.3rem}
+  .card p{color:var(--muted);margin:0}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:2rem;counter-reset:step}
+  .step{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+  .step::before{counter-increment:step;content:counter(step);display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--wood-dark);color:#fff;font-weight:700;margin-bottom:.9rem}
+  .step h3{font-size:1.15rem}
+  .step p{color:var(--muted);margin:0}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+  form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem}
+  label{display:block;font-weight:600;margin-bottom:.35rem;font-size:.95rem}
+  input,textarea{width:100%;padding:.8rem .95rem;border:1px solid #cdb99f;border-radius:12px;font:inherit;background:#fffdf9;margin-bottom:1.1rem}
+  input:focus,textarea:focus{outline:3px solid rgba(154,106,63,.35);border-color:var(--wood)}
+  button{width:100%;padding:.95rem;border:0;border-radius:999px;background:var(--wood-dark);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+  button:hover{background:var(--wood)}
+  .form-note{font-size:.9rem;color:var(--muted);margin-top:1rem}
+  .contact-box{background:linear-gradient(160deg,#3a2a1c,#241a11);color:#f5ead9;border-radius:var(--radius);padding:2rem}
+  .contact-box h2{color:#fff}
+  .contact-box a{color:#f0c98f}
+  .contact-box p{margin-bottom:.6rem}
+  footer{padding:2rem 0 2.6rem;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line)}
+  @media (max-width:760px){
+    .split{grid-template-columns:1fr}
+    nav a{margin-left:.9rem}
+    .hero{padding:3rem 0 2.5rem}
+    section{padding:2.6rem 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="banner">Neoficiální návrh nového webu. Ukázka od Curuby (<a href="https://curuba.cz">curuba.cz</a>). Nejde o oficiální stránky firmy.</div>
+
+<header class="site">
+  <div class="wrap site-row">
+    <div class="brand">Truhlářství Wojnar<span>Český Těšín – Dolní Žukov</span></div>
+    <nav aria-label="Hlavní navigace">
+      <a href="#sluzby">Co vyrábím</a>
+      <a href="#jak-to-probiha">Jak to probíhá</a>
+      <a href="#poptavka">Poptávka</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Kuchyně a nábytek na míru</p>
+      <h1>Nábytek, který sedí vašemu domovu.</h1>
+      <p class="lead">Jmenuji se Václav Wojnar. Vyrábím kuchyně a nábytek na míru v Českém Těšíně. Zaměření a rozpočet zakázky máte ode mě zdarma.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#poptavka">Poptat výrobu</a>
+        <a class="btn btn-ghost" href="tel:+420604130149">Zavolat: +420 604 130 149</a>
+      </div>
+      <div class="facts">
+        <div class="fact"><strong>Téměř 30 let</strong><span>stolařské praxe</span></div>
+        <div class="fact"><strong>20 let</strong><span>samostatně podnikám</span></div>
+        <div class="fact"><strong>Zdarma</strong><span>zaměření a rozpočet zakázky</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="sluzby">
+    <div class="wrap">
+      <h2>Co vyrábím</h2>
+      <p class="section-lead">Každá zakázka vzniká na míru vašemu prostoru. Nejdřív si řekneme, co potřebujete. Pak vše přesně zaměřím.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="swatch" aria-hidden="true"></div>
+          <h3>Kuchyně na míru</h3>
+          <p>Kuchyň navržená podle vašeho prostoru a způsobu vaření. Rozpočet znáte předem, ještě před zahájením výroby.</p>
+        </article>
+        <article class="card">
+          <div class="swatch" aria-hidden="true"></div>
+          <h3>Nábytek na míru</h3>
+          <p>Nábytek přesně do vašeho interiéru. Hodí se i tam, kde hotové kusy z obchodu nesedí.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="jak-to-probiha">
+    <div class="wrap">
+      <h2>Jak to probíhá</h2>
+      <p class="section-lead">Tři jednoduché kroky od první zprávy po rozpočet.</p>
+      <div class="steps">
+        <div class="step">
+          <h3>Ozvěte se</h3>
+          <p>Zavolejte, napište e-mail, nebo vyplňte poptávku níže. Stručně popište, co potřebujete vyrobit.</p>
+        </div>
+        <div class="step">
+          <h3>Zaměření zdarma</h3>
+          <p>Domluvíme si termín a prostor přesně zaměřím. Probereme vaše představy i možnosti.</p>
+        </div>
+        <div class="step">
+          <h3>Rozpočet zdarma</h3>
+          <p>Připravím rozpočet zakázky. Teprve potom se rozhodnete, zda do výroby půjdeme.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="poptavka">
+    <div class="wrap split">
+      <div>
+        <h2>Poptávka</h2>
+        <p class="section-lead">Napište, co potřebujete vyrobit. Ozvu se vám a domluvíme další postup.</p>
+        <p>Raději mluvíte přímo? Zavolejte na <a href="tel:+420604130149">+420 604 130 149</a>. Nebo napište na <a href="mailto:wojnarv@seznam.cz">wojnarv@seznam.cz</a>.</p>
+      </div>
+      <form onsubmit="return false" aria-label="Ukázkový poptávkový formulář">
+        <label for="jmeno">Vaše jméno</label>
+        <input id="jmeno" name="jmeno" type="text" autocomplete="name" placeholder="Například Jan Novák">
+        <label for="telefon">Telefon</label>
+        <input id="telefon" name="telefon" type="tel" autocomplete="tel" placeholder="Například 777 123 456">
+        <label for="vyroba">Co potřebujete vyrobit?</label>
+        <textarea id="vyroba" name="vyroba" rows="4" placeholder="Například kuchyňskou linku do bytu"></textarea>
+        <label for="misto">Místo realizace</label>
+        <input id="misto" name="misto" type="text" placeholder="Například Český Těšín">
+        <button type="submit">Odeslat poptávku</button>
+        <p class="form-note">Toto je jen ukázkový formulář, nikam se neodesílá. V ostrém webu poptávka přijde e-mailem přímo panu Wojnarovi.</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="kontakt" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact-box">
+        <h2>Kontakt</h2>
+        <p><strong>Truhlářství Wojnar</strong> – Václav Wojnar</p>
+        <p>Ropická 6, 737 01 Český Těšín – Dolní Žukov</p>
+        <p>Telefon: <a href="tel:+420604130149">+420 604 130 149</a></p>
+        <p>E-mail: <a href="mailto:wojnarv@seznam.cz">wojnarv@seznam.cz</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Truhlářství Wojnar, Václav Wojnar, Ropická 6, 737 01 Český Těšín – Dolní Žukov.</p>
+    <p>Neoficiální návrh nového webu. Ukázka od Curuby (curuba.cz). Nejde o oficiální stránky firmy.</p>
+  </div>
+</footer>
+
+</body>
+</html>
