@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Neoficiální návrh nového webu pro Pokrývačství Strádal od Curuby.">
+<title>Pokrývačství Strádal – návrh nového webu</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#111;background:#f7f3ea;overflow-x:hidden}
+.banner{background:#111;color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:10px 5vw}
+.banner b{color:#ffd166}
+.wrap{padding:0 5vw;max-width:1400px;margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:baseline;padding:26px 0 16px;border-bottom:4px solid #111}
+.logo{font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+nav a{color:#111;text-decoration:none;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-left:32px}
+.hero{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:56px 0 0}
+.kicker{grid-column:1/9;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.kicker span{background:#ffd166;padding:4px 10px}
+h1{grid-column:1/12;font-size:clamp(46px,9vw,132px);line-height:.95;font-weight:700;letter-spacing:-.025em;text-transform:uppercase}
+h1 .a{color:#0f4c5c}h1 .b{color:#c75109}
+h1 .outline{color:transparent;-webkit-text-stroke:2.5px #111}
+.hero-side{grid-column:9/13;align-self:end}
+.lead{font-size:19px;line-height:1.5;margin-bottom:20px}
+.cta{display:inline-block;background:#0f4c5c;color:#fff;text-decoration:none;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:14px;padding:16px 26px}
+.strip{margin:48px -5vw 0;background:#c75109;color:#fff;padding:14px 5vw;font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;overflow:hidden}
+.strip b{color:#ffd166}
+section{padding:56px 0;border-bottom:2px solid #111}
+.sec-head{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-bottom:40px;align-items:center}
+.num{grid-column:1/2;font-size:15px;font-weight:700;color:#fff;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%}
+h2{grid-column:2/11;font-size:clamp(32px,5vw,60px);letter-spacing:-.02em;text-transform:uppercase}
+.cards{display:grid;grid-template-columns:repeat(12,1fr);border:2px solid #111}
+.card{grid-column:span 4;padding:28px;border-right:2px solid #111;border-bottom:2px solid #111;min-height:210px;display:flex;flex-direction:column;justify-content:space-between}
+.card .n{font-size:13px;font-weight:700;letter-spacing:.1em}
+.card h3{font-size:27px;line-height:1.1;margin:32px 0 10px}
+.card p{font-size:15px;line-height:1.55}
+.photos{display:grid;grid-template-columns:repeat(12,1fr);border:2px solid #111}
+.ph{position:relative;overflow:hidden;border-right:2px solid #111;border-bottom:2px solid #111}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;filter:saturate(1.05) contrast(1.03)}
+.ph figcaption{position:absolute;left:0;bottom:0;background:#ffd166;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;max-width:90%}
+.ph.big{grid-column:span 8;aspect-ratio:16/10}
+.ph.small{grid-column:span 4;aspect-ratio:4/3.35}
+.ph.wide{grid-column:span 4;aspect-ratio:4/3}
+.ph.block{grid-column:span 8;color:#fff;display:flex;align-items:center;padding:30px;font-size:clamp(21px,3vw,34px);font-weight:700;line-height:1.15;text-transform:uppercase}
+.note{font-size:13px;color:#444;margin-top:12px}
+.about{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.about p{grid-column:2/9;font-size:23px;line-height:1.5}
+.about p b{background:#ffd166;padding:0 6px}
+.stats{grid-column:9/13}
+.stat{border-top:6px solid #0f4c5c;padding:12px 0 20px}
+.stat:nth-child(2){border-top-color:#c75109}
+.stat b{display:block;font-size:56px;letter-spacing:-.03em;line-height:1}
+.stat span{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:#444}
+.contact{background:#ffd166;margin:0 -5vw;padding:56px 5vw;border-bottom:none}
+.contact-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.big-t{grid-column:2/10;font-size:clamp(32px,5.5vw,68px);font-weight:700;line-height:1.05;text-transform:uppercase}
+.big-t a{color:#111;text-decoration:none;border-bottom:8px solid #0f4c5c}
+.addr{grid-column:10/13;font-size:15px;line-height:1.8}
+.addr a{color:#111}
+footer{padding:26px 0 40px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#555;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:820px){.kicker,h1,.hero-side,.about p,.stats,.big-t,.addr{grid-column:1/13}.card,.ph.big,.ph.small,.ph.wide,.ph.block{grid-column:span 12}nav{display:none}}
+</style></head><body>
+<div class="banner">Neoficiální návrh nového webu · Ukázka od <b>Curuby</b> (curuba.cz) · Nejde o oficiální stránky firmy</div>
+<div class="wrap">
+<header><div class="logo">Pokrývačství Strádal</div><nav><a href="#sluzby">Služby</a><a href="#onas">O nás</a><a href="#kontakt">Kontakt</a></nav></header>
+<div class="hero"><div class="kicker"><span>Pokrývačství · Brozany nad Ohří</span></div>
+<h1>Všechny typy<br><span class="outline">střech</span><br>na <span class="b">klíč</span>.</h1>
+<div class="hero-side"><p class="lead">Střechy na novostavby, opravy i kompletní rekonstrukce. Autorizace na tvrdé i měkké krytiny.</p>
+<a class="cta" href="tel:+420724301063">Zavolat +420 724 301 063</a></div></div>
+<div class="strip">Střechy na klíč <b>·</b> Tašky a šindele <b>·</b> Ploché střechy <b>·</b> Střešní okna <b>·</b> Hromosvody <b>·</b> Likvidace eternitu</div>
+<section id="sluzby"><div class="sec-head"><div class="num" style="background:#0f4c5c">01</div><h2>Co nabízíme</h2></div><div class="cards"><div class="card" style="background:#ffffff;color:#111111"><div class="n">1.1</div><div><h3>Střechy na klíč</h3><p>Novostavby, opravy a kompletní rekonstrukce střech.</p></div></div><div class="card" style="background:#111111;color:#ffffff"><div class="n">1.2</div><div><h3>Tašky a šindele</h3><p>Betonové a pálené tašky, šindele IKO, falcované krytiny.</p></div></div><div class="card" style="background:#c75109;color:#ffffff"><div class="n">1.3</div><div><h3>Ploché střechy</h3><p>Asfaltové a modifikované pásy.</p></div></div><div class="card" style="background:#0f4c5c;color:#ffffff"><div class="n">1.4</div><div><h3>Střešní okna</h3><p>Dodávka a montáž oken Velux a Fakro.</p></div></div><div class="card" style="background:#c75109;color:#ffffff"><div class="n">1.5</div><div><h3>Hromosvody</h3><p>Montáže hromosvodů včetně revizní zprávy.</p></div></div><div class="card" style="background:#ffd166;color:#111111"><div class="n">1.6</div><div><h3>Likvidace eternitu</h3><p>Demontáž a likvidace azbestových krytin na klíč.</p></div></div></div></section>
+<section id="onas"><div class="sec-head"><div class="num" style="background:#0f4c5c">03</div><h2>O nás</h2></div>
+<div class="about"><p>Pokrývačství Strádal provádí <b>všechny typy střech</b> na novostavby i rekonstrukce, formou kompletní dodávky na klíč. Dělá také tesařství a likvidaci eternitu.</p><div class="stats"><div class="stat"><b>na klíč</b><span>kompletní dodávka střechy</span></div><div class="stat"><b>2</b><span>autorizace na krytiny</span></div></div></div></section>
+</div>
+<section class="contact" id="kontakt"><div class="wrap" style="padding:0">
+<div class="sec-head"><div class="num" style="background:#111">04</div><h2>Kontakt</h2></div>
+<div class="contact-grid"><div class="big-t">Zavolejte nám.<br><a href="tel:+420724301063">+420 724 301 063</a></div>
+<div class="addr">Pokrývačství Strádal<br>Mikulova 170, 411 81 Brozany nad Ohří<br><br><a href="mailto:pokryvacstvisro@seznam.cz">pokryvacstvisro@seznam.cz</a></div></div>
+</div></section>
+<div class="wrap"><footer><span>Pokrývačství Strádal</span><span>Neoficiální návrh webu od Curuby, curuba.cz</span></footer></div>
+</body></html>
